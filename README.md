@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi, I'm Virgílio 👋
 
-<!--
-**kercha01/kercha01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python & Django Backend Developer | Linux & Cybersecurity
 
-Here are some ideas to get you started:
+I build practical web applications, backend systems, and REST APIs with Python and Django.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in building reliable software, understanding how systems work, and exploring the intersection between backend development, Linux, and cybersecurity.
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+* Python
+* HTML
+* CSS
+* JavaScript
+
+**Backend**
+
+* Django
+* Django REST Framework
+* REST APIs
+
+**Database**
+
+* SQLite
+* PostgreSQL
+
+**Tools & Systems**
+
+* Git & GitHub
+* Linux
+* Docker
+
+## 🚀 What I'm Building
+
+* Web applications with Django
+* REST APIs
+* Business management systems
+* Automation tools with Python
+* Security-oriented Python projects
+
+## 📚 Currently Learning
+
+* Advanced Django
+* Django REST Framework
+* PostgreSQL
+* Docker
+* Deployment
+* Cybersecurity
+
+## 🕰️ My Journey
+
+I started my programming journey building websites with HTML, CSS, and JavaScript.
+
+Today, my focus is backend development with Python and Django, while expanding my knowledge of Linux, systems, and cybersecurity.
+
+## 🎯 Goals
+
+My goal is to build useful, well-structured software and continuously improve as a backend developer.
+
+---
+
+*Always learning. Always building.*
